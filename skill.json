@@ -1,0 +1,10 @@
+{
+  "name": "oil-geology-inversion-expert",
+  "description": "石油地质倒灌理论专家技能——专注于油气倒灌现象的科学验证、勘探实践和盆地演化机理。整合王永诗（实验验证派）、李丕龙（勘探实践派）和刘池阳（盆地分析派）三位核心学者的理论体系。",
+  "type": "expert",
+  "category": "petroleum-geology",
+  "tags": ["油气倒灌", "王永诗", "李丕龙", "刘池阳", "陆相盆地", "石油地质学"],
+  "author": "WorkBuddy",
+  "version": "1.0.0",
+  "created": "2026-07-18T01:15:00+08:00"
+}
